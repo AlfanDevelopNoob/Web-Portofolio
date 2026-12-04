@@ -1,0 +1,132 @@
+/* ===== INFO KONTAK ===== */
+.contact-info {
+  padding: 1.75rem;
+  background-color: #1F150C;
+  border: 1px solid #412D15;
+  border-radius: 1.25rem;
+  text-align: left;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+}
+
+.contact-icon {
+  width: 46px;
+  height: 46px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #412D15;
+  color: #E1DCC9;
+  font-size: 1.1rem;
+  border-radius: 0.75rem;
+}
+
+.contact-item small,
+.contact-small {
+  color: #A89F8A;
+  font-size: 0.8rem;
+}
+
+.contact-divider {
+  border-color: #412D15;
+  opacity: 1;
+  margin: 1.5rem 0;
+}
+
+/* ===== FORM ===== */
+.contact-form {
+  padding: 1.75rem;
+  background-color: #1F150C;
+  border: 1px solid #412D15;
+  border-radius: 1.25rem;
+}
+
+.contact-form .form-label {
+  font-size: 0.85rem;
+  color: #A89F8A;
+}
+
+.form-dark {
+  background-color: #000;
+  border: 1px solid #412D15;
+  color: #E1DCC9;
+  border-radius: 0.7rem;
+  padding: 0.65rem 0.9rem;
+}
+
+.form-dark::placeholder {
+  color: #6b6252;
+}
+
+.form-dark:focus {
+  background-color: #000;
+  color: #E1DCC9;
+  border-color: #E1DCC9;
+  box-shadow: 0 0 0 0.2rem rgba(225, 220, 201, 0.12);
+}
+
+textarea.form-dark {
+  resize: vertical;
+  min-height: 130px;
+}
+
+/* status pengiriman (dipakai nanti oleh EmailJS) */
+#form-status.ok  { color: #7BD88F; }
+#form-status.err { color: #F28B82; }
+/* ===== TOGGLE ===== */
+.contact-toggle {
+  display: flex;
+  padding: 0.3rem;
+  background-color: #000;
+  border: 1px solid #412D15;
+  border-radius: 50rem;
+}
+
+.contact-toggle button {
+  flex: 1;
+  padding: 0.55rem 1rem;
+  background: transparent;
+  border: none;
+  border-radius: 50rem;
+  color: #A89F8A;
+  font-weight: 600;
+  transition: background-color 0.25s, color 0.25s;
+}
+
+.contact-toggle button:hover:not(.active) {
+  color: #E1DCC9;
+}
+
+.contact-toggle button.active {
+  background-color: #E1DCC9;
+  color: #000;
+}
+
+/* animasi saat panel berganti */
+.contact-panel {
+  animation: panelIn 0.35s ease;
+}
+
+@keyframes panelIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: none; }
+}
+
+/* tombol kirim WhatsApp */
+.btn-wa {
+  --bs-btn-color: #000;
+  --bs-btn-bg: #25D366;
+  --bs-btn-border-color: #25D366;
+  --bs-btn-hover-color: #000;
+  --bs-btn-hover-bg: #1FB855;
+  --bs-btn-hover-border-color: #1FB855;
+  --bs-btn-active-color: #000;
+  --bs-btn-active-bg: #1FB855;
+  --bs-btn-active-border-color: #1FB855;
+}

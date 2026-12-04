@@ -1,0 +1,47 @@
+.portfolio-label {
+  color: #E1DCC9;
+  letter-spacing: 0.3em;
+  font-size: 0.9rem;
+}
+
+.btn-main {
+  --bs-btn-color: #000000;
+  --bs-btn-bg: #E1DCC9;
+  --bs-btn-border-color: #E1DCC9;
+  --bs-btn-hover-color: #E1DCC9;
+  --bs-btn-hover-bg: #412D15;
+  --bs-btn-hover-border-color: #412D15;
+  --bs-btn-active-color: #E1DCC9;
+  --bs-btn-active-bg: #412D15;
+  --bs-btn-active-border-color: #412D15;
+}
+
+.btn-outline-main {
+  --bs-btn-color: #E1DCC9;
+  --bs-btn-border-color: #412D15;
+  --bs-btn-hover-color: #E1DCC9;
+  --bs-btn-hover-bg: #412D15;
+  --bs-btn-hover-border-color: #412D15;
+  --bs-btn-active-color: #E1DCC9;
+  --bs-btn-active-bg: #412D15;
+  --bs-btn-active-border-color: #412D15;
+}
+
+.social-btn {
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #412D15;
+  border-radius: 0.6rem;
+  background-color: #1F150C;
+  color: #E1DCC9;
+  text-decoration: none;
+  transition: background-color 0.2s, transform 0.2s;
+}
+.social-btn:hover {
+  background-color: #412D15;
+  color: #E1DCC9;
+  transform: translateY(-2px);
+}

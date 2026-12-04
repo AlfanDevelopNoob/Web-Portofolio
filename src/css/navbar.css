@@ -1,0 +1,12 @@
+.nav-pills {
+  background-color: rgba(31, 21, 12, 0.4); /* #1F150C dengan opacity 40% */
+  backdrop-filter: blur(10px);
+  --bs-nav-link-color: #E1DCC9;
+  --bs-nav-link-hover-color: #E1DCC9;
+  --bs-nav-pills-link-active-bg: #E1DCC9;
+  --bs-nav-pills-link-active-color: #000000;
+}
+
+.nav-pills .nav-link:not(.active):hover {
+  background-color: #412D15;
+}

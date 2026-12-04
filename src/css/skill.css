@@ -1,0 +1,76 @@
+#skill {
+  background: radial-gradient(circle at 50% 50%, rgba(65, 45, 21, 0.35), transparent 60%);
+}
+.tech-group {
+  color: #A89F8A;
+  font-size: 0.85rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+}
+.tech-group-wrap {
+  width: 100%;
+}
+
+.tech-group {
+  color: #A89F8A;
+  font-size: 0.85rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+}
+
+.tech-img {
+  width: 2.6rem;
+  height: 2.6rem;
+}
+.tech-label {
+  color: #A89F8A;
+  letter-spacing: 0.25em;
+  font-size: 0.8rem;
+}
+
+.tech-card {
+  width: 120px;
+  padding: 1.25rem 0.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+  background-color: #1F150C;
+  border: 1px solid #412D15;
+  border-radius: 1rem;
+  font-size: 0.9rem;
+  transition: transform 0.2s, background-color 0.2s, border-color 0.2s;
+}
+
+.tech-card:hover {
+  cursor:pointer;
+  background-color: #412D15;
+  border-color: #E1DCC9;
+  transform: translateY(-6px);
+}
+
+/* semua ikon sama tinggi supaya teksnya sejajar */
+.tech-icon {
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.6rem;
+}
+
+/* Font Awesome tidak punya ikon TypeScript, jadi dibuat sendiri */
+.ts-badge {
+  width: 2.5rem;
+  height: 2.5rem;
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-end;
+  padding: 0 0.25rem 0.1rem 0;
+  background-color: #3178C6;
+  color: #fff;
+  font-size: 1.1rem;
+  font-weight: 700;
+  border-radius: 0.3rem;
+}
