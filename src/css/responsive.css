@@ -1,0 +1,52 @@
+@media (max-width: 991.98px) {
+  #about .about-photo-wrap {
+    margin-inline: auto;
+  }
+
+  #about .about-text {
+    max-width: none;
+  }
+}
+
+/* Mobile */
+@media (max-width: 575.98px) {
+  /* nav pill lebih ringkas agar muat di layar kecil */
+  header nav {
+    padding-top: 0.65rem !important;
+  }
+
+  header .nav-pills {
+    gap: 0.1rem !important;
+    padding: 0.45rem 0.6rem !important;
+    max-width: 100%;
+  }
+
+  header .nav-pills .nav-link {
+    padding: 0.4rem 0.72rem;
+    font-size: 0.8rem;
+  }
+
+  /* tombol jadi full-width di hero & about */
+  #home .btn,
+  #about .btn {
+    width: 100%;
+  }
+
+  .about-badge {
+    font-size: 0.74rem;
+    padding: 0.5rem 0.9rem;
+  }
+
+  /* kartu tech jadi 2 per baris di layar sempit */
+  .tech-card {
+    flex: 1 1 44%;
+    min-width: 0;
+  }
+}
+
+/* Layar lebar */
+@media (min-width: 1400px) {
+  main > section {
+    max-width: 1200px;
+  }
+}
