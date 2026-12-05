@@ -39,7 +39,6 @@
   margin: 1.5rem 0;
 }
 
-/* ===== FORM ===== */
 .contact-form {
   padding: 1.75rem;
   background-color: #1F150C;
@@ -76,7 +75,6 @@ textarea.form-dark {
   min-height: 130px;
 }
 
-/* status pengiriman (dipakai nanti oleh EmailJS) */
 #form-status.ok  { color: #7BD88F; }
 #form-status.err { color: #F28B82; }
 /* ===== TOGGLE ===== */

@@ -51,7 +51,6 @@
   transform: translateY(-6px);
 }
 
-/* semua ikon sama tinggi supaya teksnya sejajar */
 .tech-icon {
   height: 48px;
   display: flex;
@@ -60,7 +59,6 @@
   font-size: 2.6rem;
 }
 
-/* Font Awesome tidak punya ikon TypeScript, jadi dibuat sendiri */
 .ts-badge {
   width: 2.5rem;
   height: 2.5rem;

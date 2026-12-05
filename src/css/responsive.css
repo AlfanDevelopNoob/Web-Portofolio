@@ -8,9 +8,7 @@
   }
 }
 
-/* Mobile */
 @media (max-width: 575.98px) {
-  /* nav pill lebih ringkas agar muat di layar kecil */
   header nav {
     padding-top: 0.65rem !important;
   }
@@ -26,7 +24,6 @@
     font-size: 0.8rem;
   }
 
-  /* tombol jadi full-width di hero & about */
   #home .btn,
   #about .btn {
     width: 100%;
@@ -37,7 +34,6 @@
     padding: 0.5rem 0.9rem;
   }
 
-  /* kartu tech jadi 2 per baris di layar sempit */
   .tech-card {
     flex: 1 1 44%;
     min-width: 0;
